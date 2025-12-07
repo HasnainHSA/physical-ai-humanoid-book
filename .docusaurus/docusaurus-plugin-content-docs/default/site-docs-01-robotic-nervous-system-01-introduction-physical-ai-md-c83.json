@@ -1,0 +1,25 @@
+{
+  "id": "robotic-nervous-system/introduction-physical-ai",
+  "title": "Chapter 1: Physical AI Foundations",
+  "description": "Module 2 hours | Complexity Level: Beginner",
+  "source": "@site/docs/01-robotic-nervous-system/01-introduction-physical-ai.md",
+  "sourceDirName": "01-robotic-nervous-system",
+  "slug": "/robotic-nervous-system/introduction-physical-ai",
+  "permalink": "/docs/robotic-nervous-system/introduction-physical-ai",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/specifykit/ai-native-book/tree/main/docs/01-robotic-nervous-system/01-introduction-physical-ai.md",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 1,
+  "frontMatter": {},
+  "sidebar": "mainSidebar",
+  "previous": {
+    "title": "Module 1: Building the Robot's Neural Network",
+    "permalink": "/docs/robotic-nervous-system/"
+  },
+  "next": {
+    "title": "Chapter 2: ROS 2 Structural Framework",
+    "permalink": "/docs/robotic-nervous-system/ros2-architecture"
+  }
+}

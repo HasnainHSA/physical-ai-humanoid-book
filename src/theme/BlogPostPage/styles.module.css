@@ -1,0 +1,227 @@
+/* Blog Post Page Styles */
+.blogPostPage {
+  padding: 3rem 0;
+  min-height: 100vh;
+}
+
+.blogPostArticle {
+  background: rgba(255, 255, 255, 0.8);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  border: 1px solid rgba(255, 149, 0, 0.2);
+  border-radius: 20px;
+  padding: 3rem;
+  box-shadow: 0 8px 32px rgba(255, 149, 0, 0.1);
+  margin-bottom: 2rem;
+}
+
+[data-theme='dark'] .blogPostArticle {
+  background: rgba(26, 26, 26, 0.8);
+  border: 1px solid rgba(255, 149, 0, 0.3);
+}
+
+/* Article Header */
+.blogPostArticle header {
+  margin-bottom: 2rem;
+  padding-bottom: 2rem;
+  border-bottom: 2px solid rgba(255, 149, 0, 0.1);
+}
+
+[data-theme='dark'] .blogPostArticle header {
+  border-bottom-color: rgba(255, 149, 0, 0.2);
+}
+
+.blogPostArticle h1 {
+  font-size: 2.5rem;
+  font-weight: 800;
+  line-height: 1.2;
+  margin-bottom: 1rem;
+  background: linear-gradient(135deg, #ff9500 0%, #ffd700 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+/* Article Content */
+.blogPostArticle article {
+  font-size: 1.1rem;
+  line-height: 1.8;
+  color: #333;
+}
+
+[data-theme='dark'] .blogPostArticle article {
+  color: #ddd;
+}
+
+.blogPostArticle article h2 {
+  font-size: 1.8rem;
+  font-weight: 700;
+  margin-top: 2.5rem;
+  margin-bottom: 1rem;
+  color: #ff6b00;
+}
+
+[data-theme='dark'] .blogPostArticle article h2 {
+  color: #ffb84d;
+}
+
+.blogPostArticle article h3 {
+  font-size: 1.4rem;
+  font-weight: 600;
+  margin-top: 2rem;
+  margin-bottom: 0.75rem;
+  color: #ff9500;
+}
+
+.blogPostArticle article p {
+  margin-bottom: 1.5rem;
+}
+
+.blogPostArticle article img {
+  border-radius: 12px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+  margin: 2rem 0;
+}
+
+.blogPostArticle article blockquote {
+  border-left: 4px solid #ff9500;
+  padding-left: 1.5rem;
+  margin: 2rem 0;
+  font-style: italic;
+  color: #666;
+}
+
+[data-theme='dark'] .blogPostArticle article blockquote {
+  color: #aaa;
+}
+
+.blogPostArticle article code {
+  background: rgba(255, 149, 0, 0.1);
+  padding: 0.2em 0.4em;
+  border-radius: 3px;
+  font-size: 0.9em;
+}
+
+.blogPostArticle article pre {
+  border-radius: 12px;
+  margin: 2rem 0;
+}
+
+/* Blog Post Paginator */
+.blogPostPaginator {
+  margin-top: 3rem;
+}
+
+/* Author Info */
+.blogPostArticle .avatar {
+  margin-bottom: 1.5rem;
+}
+
+.blogPostArticle .avatar__intro {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.blogPostArticle .avatar__photo {
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  border: 3px solid #ff9500;
+}
+
+.blogPostArticle .avatar__name {
+  font-weight: 700;
+  color: #ff6b00;
+  font-size: 1.1rem;
+}
+
+[data-theme='dark'] .blogPostArticle .avatar__name {
+  color: #ffb84d;
+}
+
+/* Tags */
+.blogPostArticle .tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  margin-top: 2rem;
+  padding-top: 2rem;
+  border-top: 1px solid rgba(255, 149, 0, 0.1);
+}
+
+[data-theme='dark'] .blogPostArticle .tags {
+  border-top-color: rgba(255, 149, 0, 0.2);
+}
+
+.blogPostArticle .tags a {
+  padding: 0.5rem 1rem;
+  background: rgba(255, 149, 0, 0.1);
+  color: #ff9500;
+  border-radius: 20px;
+  font-size: 0.9rem;
+  text-decoration: none;
+  transition: all 0.3s ease;
+  font-weight: 600;
+}
+
+.blogPostArticle .tags a:hover {
+  background: rgba(255, 149, 0, 0.2);
+  transform: translateY(-2px);
+}
+
+/* Responsive Design */
+@media (max-width: 996px) {
+  .blogPostPage {
+    padding: 2rem 0;
+  }
+
+  .blogPostArticle {
+    padding: 2rem;
+  }
+
+  .blogPostArticle h1 {
+    font-size: 2rem;
+  }
+
+  .blogPostArticle article {
+    font-size: 1rem;
+  }
+
+  .blogPostArticle article h2 {
+    font-size: 1.5rem;
+  }
+
+  .blogPostArticle article h3 {
+    font-size: 1.2rem;
+  }
+}
+
+@media (max-width: 768px) {
+  .blogPostArticle {
+    padding: 1.5rem;
+  }
+
+  .blogPostArticle h1 {
+    font-size: 1.75rem;
+  }
+}
+
+@media (max-width: 576px) {
+  .blogPostPage {
+    padding: 1rem 0;
+  }
+
+  .blogPostArticle {
+    padding: 1.25rem;
+    border-radius: 15px;
+  }
+
+  .blogPostArticle h1 {
+    font-size: 1.5rem;
+  }
+
+  .blogPostArticle article {
+    font-size: 0.95rem;
+  }
+}
