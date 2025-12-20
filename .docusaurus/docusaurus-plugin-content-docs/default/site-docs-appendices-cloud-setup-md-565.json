@@ -5,20 +5,20 @@
   "source": "@site/docs/appendices/cloud-setup.md",
   "sourceDirName": "appendices",
   "slug": "/appendices/cloud-setup",
-  "permalink": "/docs/appendices/cloud-setup",
+  "permalink": "/physical-ai-humanoid-book/docs/appendices/cloud-setup",
   "draft": false,
   "unlisted": false,
-  "editUrl": "https://github.com/specifykit/ai-native-book/tree/main/docs/appendices/cloud-setup.md",
+  "editUrl": "https://github.com/HasnainHSA/physical-ai-humanoid-book/tree/main/docs/appendices/cloud-setup.md",
   "tags": [],
   "version": "current",
   "frontMatter": {},
   "sidebar": "mainSidebar",
   "previous": {
     "title": "Troubleshooting Guide",
-    "permalink": "/docs/appendices/troubleshooting"
+    "permalink": "/physical-ai-humanoid-book/docs/appendices/troubleshooting"
   },
   "next": {
     "title": "Additional Resources",
-    "permalink": "/docs/appendices/resources"
+    "permalink": "/physical-ai-humanoid-book/docs/appendices/resources"
   }
 }

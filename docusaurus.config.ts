@@ -15,14 +15,14 @@ const config: Config = {
   },
 
   // Set the production url of your site here
-  url: 'https://hasnainHSA.github.io', // GitHub Pages deployment URL
+  url: 'https://hasnainhsa.github.io', // GitHub Pages deployment URL
   // Set the /<baseUrl>/ pathname under which your site is served
   // For GitHub pages deployment, it is often '/<projectName>/'
-  baseUrl: '/', // Changed to root for local development
+  baseUrl: '/physical-ai-humanoid-book/', // Must match your repo name for GitHub Pages
 
   // GitHub pages deployment config.
-  organizationName: 'specifykit', // Usually your GitHub org/user name.
-  projectName: 'ai-native-book', // Usually your repo name.
+  organizationName: 'HasnainHSA', // Your GitHub username
+  projectName: 'physical-ai-humanoid-book', // Your repo name
 
   onBrokenLinks: 'throw',
 
@@ -43,7 +43,7 @@ const config: Config = {
           // Please change this to your repo.
           // Remove this to remove the "edit this page" links.
           editUrl:
-            'https://github.com/specifykit/ai-native-book/tree/main/', // Changed to project repo
+            'https://github.com/HasnainHSA/physical-ai-humanoid-book/tree/main/',
         },
         blog: {
           showReadingTime: true,
@@ -54,7 +54,7 @@ const config: Config = {
           // Please change this to your repo.
           // Remove this to remove the "edit this page" links.
           editUrl:
-            'https://github.com/specifykit/ai-native-book/tree/main/', // Changed to project repo
+            'https://github.com/HasnainHSA/physical-ai-humanoid-book/tree/main/',
           // Useful options to enforce blogging best practices
           onInlineTags: 'warn',
           onInlineAuthors: 'warn',
@@ -90,7 +90,7 @@ const config: Config = {
         },
         { to: '/blog', label: 'Blog', position: 'left' },
         {
-          href: 'https://github.com/specifykit/ai-native-book', // Changed to project repo
+          href: 'https://github.com/HasnainHSA/physical-ai-humanoid-book',
           label: 'GitHub',
           position: 'right',
         },

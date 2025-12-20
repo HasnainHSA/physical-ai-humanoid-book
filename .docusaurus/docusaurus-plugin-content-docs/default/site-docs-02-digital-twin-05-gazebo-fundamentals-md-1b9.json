@@ -5,10 +5,10 @@
   "source": "@site/docs/02-digital-twin/05-gazebo-fundamentals.md",
   "sourceDirName": "02-digital-twin",
   "slug": "/digital-twin/gazebo-fundamentals",
-  "permalink": "/docs/digital-twin/gazebo-fundamentals",
+  "permalink": "/physical-ai-humanoid-book/docs/digital-twin/gazebo-fundamentals",
   "draft": false,
   "unlisted": false,
-  "editUrl": "https://github.com/specifykit/ai-native-book/tree/main/docs/02-digital-twin/05-gazebo-fundamentals.md",
+  "editUrl": "https://github.com/HasnainHSA/physical-ai-humanoid-book/tree/main/docs/02-digital-twin/05-gazebo-fundamentals.md",
   "tags": [],
   "version": "current",
   "sidebarPosition": 5,
@@ -16,10 +16,10 @@
   "sidebar": "mainSidebar",
   "previous": {
     "title": "Module 2: The Digital Twin",
-    "permalink": "/docs/digital-twin/"
+    "permalink": "/physical-ai-humanoid-book/docs/digital-twin/"
   },
   "next": {
     "title": "Chapter 6: Physics Simulation",
-    "permalink": "/docs/digital-twin/physics-simulation"
+    "permalink": "/physical-ai-humanoid-book/docs/digital-twin/physics-simulation"
   }
 }

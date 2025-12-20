@@ -1,373 +1,416 @@
 {
-  "/blog-b2f": {
-    "__comp": "a6aa9e1f",
+  "/physical-ai-humanoid-book/__docusaurus/debug-0bd": {
+    "__comp": "__comp---theme-debug-config-23-a-2ff",
     "__context": {
-      "plugin": "36994c47"
-    },
-    "sidebar": "814f3328",
-    "items": [
-      {
-        "content": "7661071f"
-      },
-      {
-        "content": "f4f34a3a"
-      },
-      {
-        "content": "8717b14a"
-      },
-      {
-        "content": "925b3f96"
-      }
-    ],
-    "__props": "c15d9823"
-  },
-  "/blog/archive-182": {
-    "__comp": "9e4087bc",
-    "__context": {
-      "plugin": "36994c47"
-    },
-    "__props": "f81c1134"
-  },
-  "/blog/authors-0b7": {
-    "__comp": "621db11d",
-    "__context": {
-      "data": {
-        "blogMetadata": "acecf23e"
-      },
-      "plugin": "36994c47"
-    },
-    "sidebar": "814f3328",
-    "__props": "ef8b811a"
-  },
-  "/blog/authors/all-sebastien-lorber-articles-4a1": {
-    "__comp": "33fc5bb8",
-    "__context": {
-      "data": {
-        "blogMetadata": "acecf23e"
-      },
-      "plugin": "36994c47"
-    },
-    "items": [
-      {
-        "content": "7661071f"
-      },
-      {
-        "content": "f4f34a3a"
-      },
-      {
-        "content": "925b3f96"
-      }
-    ],
-    "sidebar": "814f3328",
-    "__props": "c9c9bef8"
-  },
-  "/blog/authors/yangshun-a68": {
-    "__comp": "33fc5bb8",
-    "__context": {
-      "data": {
-        "blogMetadata": "acecf23e"
-      },
-      "plugin": "36994c47"
-    },
-    "items": [
-      {
-        "content": "7661071f"
-      },
-      {
-        "content": "8717b14a"
-      },
-      {
-        "content": "925b3f96"
-      }
-    ],
-    "sidebar": "814f3328",
-    "__props": "1dea6ca3"
-  },
-  "/blog/first-blog-post-89a": {
-    "__comp": "ccc49370",
-    "__context": {
-      "data": {
-        "blogMetadata": "acecf23e"
-      },
-      "plugin": "36994c47"
-    },
-    "sidebar": "814f3328",
-    "content": "e273c56f"
-  },
-  "/blog/long-blog-post-9ad": {
-    "__comp": "ccc49370",
-    "__context": {
-      "data": {
-        "blogMetadata": "acecf23e"
-      },
-      "plugin": "36994c47"
-    },
-    "sidebar": "814f3328",
-    "content": "73664a40"
-  },
-  "/blog/mdx-blog-post-e9f": {
-    "__comp": "ccc49370",
-    "__context": {
-      "data": {
-        "blogMetadata": "acecf23e"
-      },
-      "plugin": "36994c47"
-    },
-    "sidebar": "814f3328",
-    "content": "59362658"
-  },
-  "/blog/tags-287": {
-    "__comp": "01a85c17",
-    "__context": {
-      "plugin": "36994c47"
-    },
-    "sidebar": "814f3328",
-    "__props": "3a2db09e"
-  },
-  "/blog/tags/docusaurus-704": {
-    "__comp": "6875c492",
-    "__context": {
-      "plugin": "36994c47"
-    },
-    "sidebar": "814f3328",
-    "items": [
-      {
-        "content": "7661071f"
-      },
-      {
-        "content": "f4f34a3a"
-      },
-      {
-        "content": "8717b14a"
-      },
-      {
-        "content": "925b3f96"
-      }
-    ],
-    "__props": "3217192f"
-  },
-  "/blog/tags/facebook-858": {
-    "__comp": "6875c492",
-    "__context": {
-      "plugin": "36994c47"
-    },
-    "sidebar": "814f3328",
-    "items": [
-      {
-        "content": "7661071f"
-      }
-    ],
-    "__props": "e5aefb32"
-  },
-  "/blog/tags/hello-299": {
-    "__comp": "6875c492",
-    "__context": {
-      "plugin": "36994c47"
-    },
-    "sidebar": "814f3328",
-    "items": [
-      {
-        "content": "7661071f"
-      },
-      {
-        "content": "8717b14a"
-      }
-    ],
-    "__props": "f82cd581"
-  },
-  "/blog/tags/hola-00d": {
-    "__comp": "6875c492",
-    "__context": {
-      "plugin": "36994c47"
-    },
-    "sidebar": "814f3328",
-    "items": [
-      {
-        "content": "925b3f96"
-      }
-    ],
-    "__props": "5e90a9b3"
-  },
-  "/blog/welcome-d2b": {
-    "__comp": "ccc49370",
-    "__context": {
-      "data": {
-        "blogMetadata": "acecf23e"
-      },
-      "plugin": "36994c47"
-    },
-    "sidebar": "814f3328",
-    "content": "d9f32620"
-  },
-  "/markdown-page-3d7": {
-    "__comp": "1f391b9e",
-    "__context": {
-      "plugin": "a7456010"
-    },
-    "content": "393be207"
-  },
-  "/docs-1c4": {
-    "__comp": "5e95c892",
-    "__context": {
-      "plugin": "aba21aa0"
+      "plugin": "plugin---physical-ai-humanoid-book-docusaurus-debugb-38-6db"
     }
   },
-  "/docs-bfa": {
-    "__comp": "a7bd4aaa",
-    "__props": "0058b4c6"
-  },
-  "/docs-c51": {
-    "__comp": "a94703ab"
-  },
-  "/docs/ai-robot-brain/-8f7": {
-    "__comp": "17896441",
-    "content": "0523084f"
-  },
-  "/docs/ai-robot-brain/isaac-ros-perception-bce": {
-    "__comp": "17896441",
-    "content": "74590bb2"
-  },
-  "/docs/ai-robot-brain/nav2-path-planning-6bf": {
-    "__comp": "17896441",
-    "content": "ae8d843f"
-  },
-  "/docs/ai-robot-brain/nvidia-isaac-sim-ff2": {
-    "__comp": "17896441",
-    "content": "3a21365d"
-  },
-  "/docs/appendices/cloud-setup-468": {
-    "__comp": "17896441",
-    "content": "5654f0e1"
-  },
-  "/docs/appendices/hardware-guide-433": {
-    "__comp": "17896441",
-    "content": "781f3542"
-  },
-  "/docs/appendices/resources-3ad": {
-    "__comp": "17896441",
-    "content": "db397fe4"
-  },
-  "/docs/appendices/troubleshooting-430": {
-    "__comp": "17896441",
-    "content": "bd6d8672"
-  },
-  "/docs/digital-twin/-d01": {
-    "__comp": "17896441",
-    "content": "e3e7d9d3"
-  },
-  "/docs/digital-twin/gazebo-fundamentals-4c3": {
-    "__comp": "17896441",
-    "content": "1b951f62"
-  },
-  "/docs/digital-twin/physics-simulation-276": {
-    "__comp": "17896441",
-    "content": "595e3cef"
-  },
-  "/docs/digital-twin/unity-integration-13f": {
-    "__comp": "17896441",
-    "content": "821bcf19"
-  },
-  "/docs/glossary-552": {
-    "__comp": "17896441",
-    "content": "e747ec83"
-  },
-  "/docs/instructor-guide-100": {
-    "__comp": "17896441",
-    "content": "8713521e"
-  },
-  "/docs/intro-38d": {
-    "__comp": "17896441",
-    "content": "0e384e19"
-  },
-  "/docs/RAG_CHATBOT_INTEGRATION-54e": {
-    "__comp": "17896441",
-    "content": "294129d0"
-  },
-  "/docs/robotic-nervous-system/-47d": {
-    "__comp": "17896441",
-    "content": "f223be73"
-  },
-  "/docs/robotic-nervous-system/introduction-physical-ai-1ae": {
-    "__comp": "17896441",
-    "content": "c830b369"
-  },
-  "/docs/robotic-nervous-system/ros2-architecture-2e6": {
-    "__comp": "17896441",
-    "content": "2d47173d"
-  },
-  "/docs/robotic-nervous-system/ros2-python-development-965": {
-    "__comp": "17896441",
-    "content": "d85affa4"
-  },
-  "/docs/robotic-nervous-system/urdf-robot-modeling-3c9": {
-    "__comp": "17896441",
-    "content": "4c19b746"
-  },
-  "/docs/student-resources/ros2_python_cheat_sheet-333": {
-    "__comp": "17896441",
-    "content": "6a6a0520"
-  },
-  "/docs/student-resources/vla_reference_card-1b0": {
-    "__comp": "17896441",
-    "content": "6ab3c41a"
-  },
-  "/docs/tutorial-basics/congratulations-70e": {
-    "__comp": "17896441",
-    "content": "822bd8ab"
-  },
-  "/docs/tutorial-basics/create-a-blog-post-315": {
-    "__comp": "17896441",
-    "content": "533a09ca"
-  },
-  "/docs/tutorial-basics/create-a-document-f86": {
-    "__comp": "17896441",
-    "content": "1e4232ab"
-  },
-  "/docs/tutorial-basics/create-a-page-9f6": {
-    "__comp": "17896441",
-    "content": "5c868d36"
-  },
-  "/docs/tutorial-basics/deploy-your-site-b91": {
-    "__comp": "17896441",
-    "content": "f55d3e7a"
-  },
-  "/docs/tutorial-basics/markdown-features-272": {
-    "__comp": "17896441",
-    "content": "18c41134"
-  },
-  "/docs/tutorial-extras/manage-docs-versions-a34": {
-    "__comp": "17896441",
-    "content": "dff1c289"
-  },
-  "/docs/tutorial-extras/translate-your-site-739": {
-    "__comp": "17896441",
-    "content": "e44a2883"
-  },
-  "/docs/video_embedding_instructions-b09": {
-    "__comp": "17896441",
-    "content": "2c40bb86"
-  },
-  "/docs/vision-language-action/-663": {
-    "__comp": "17896441",
-    "content": "ddd42f4f"
-  },
-  "/docs/vision-language-action/capstone-autonomous-humanoid-a55": {
-    "__comp": "17896441",
-    "content": "da081f40"
-  },
-  "/docs/vision-language-action/llm-cognitive-planning-281": {
-    "__comp": "17896441",
-    "content": "c659d6f9"
-  },
-  "/docs/vision-language-action/voice-to-action-796": {
-    "__comp": "17896441",
-    "content": "e73d4ce8"
-  },
-  "/-e5f": {
-    "__comp": "1df93b7f",
+  "/physical-ai-humanoid-book/__docusaurus/debug/config-c9a": {
+    "__comp": "__comp---theme-debug-config-23-a-2ff",
     "__context": {
-      "plugin": "a7456010"
+      "plugin": "plugin---physical-ai-humanoid-book-docusaurus-debugb-38-6db"
+    }
+  },
+  "/physical-ai-humanoid-book/__docusaurus/debug/content-89c": {
+    "__comp": "__comp---theme-debug-contentba-8-ce7",
+    "__context": {
+      "plugin": "plugin---physical-ai-humanoid-book-docusaurus-debugb-38-6db"
     },
-    "config": "5e9f5e1a"
+    "__props": "__props---physical-ai-humanoid-book-docusaurus-debug-content-6-fa-6bd"
+  },
+  "/physical-ai-humanoid-book/__docusaurus/debug/globalData-55f": {
+    "__comp": "__comp---theme-debug-global-dataede-0fa",
+    "__context": {
+      "plugin": "plugin---physical-ai-humanoid-book-docusaurus-debugb-38-6db"
+    }
+  },
+  "/physical-ai-humanoid-book/__docusaurus/debug/metadata-b2a": {
+    "__comp": "__comp---theme-debug-site-metadata-68-e-3d4",
+    "__context": {
+      "plugin": "plugin---physical-ai-humanoid-book-docusaurus-debugb-38-6db"
+    }
+  },
+  "/physical-ai-humanoid-book/__docusaurus/debug/registry-ed6": {
+    "__comp": "__comp---theme-debug-registry-679-501",
+    "__context": {
+      "plugin": "plugin---physical-ai-humanoid-book-docusaurus-debugb-38-6db"
+    }
+  },
+  "/physical-ai-humanoid-book/__docusaurus/debug/routes-fca": {
+    "__comp": "__comp---theme-debug-routes-946-699",
+    "__context": {
+      "plugin": "plugin---physical-ai-humanoid-book-docusaurus-debugb-38-6db"
+    }
+  },
+  "/physical-ai-humanoid-book/blog-dc6": {
+    "__comp": "__comp---theme-blog-list-pagea-6-a-7ba",
+    "__context": {
+      "plugin": "plugin---physical-ai-humanoid-book-blog-369-074"
+    },
+    "sidebar": "sidebar---physical-ai-humanoid-book-blog-814-6e8",
+    "items": [
+      {
+        "content": "content---physical-ai-humanoid-book-blog-766-446"
+      },
+      {
+        "content": "content---physical-ai-humanoid-book-blogf-4-f-2b9"
+      },
+      {
+        "content": "content---physical-ai-humanoid-book-blog-871-161"
+      },
+      {
+        "content": "content---physical-ai-humanoid-book-blog-925-479"
+      }
+    ],
+    "__props": "__props---physical-ai-humanoid-book-bloge-70-7a3"
+  },
+  "/physical-ai-humanoid-book/blog/archive-9f3": {
+    "__comp": "__comp---theme-blog-archive-page-9-e-4-1d8",
+    "__context": {
+      "plugin": "plugin---physical-ai-humanoid-book-blog-369-074"
+    },
+    "__props": "__props---physical-ai-humanoid-book-blog-archiveb-13-788"
+  },
+  "/physical-ai-humanoid-book/blog/authors-0e1": {
+    "__comp": "__comp---theme-blog-pages-blog-authors-list-page-621-70c",
+    "__context": {
+      "data": {
+        "blogMetadata": "blogMetadata---physical-ai-humanoid-book-blog-authorsace-b9f"
+      },
+      "plugin": "plugin---physical-ai-humanoid-book-blog-369-074"
+    },
+    "sidebar": "sidebar---physical-ai-humanoid-book-blog-814-6e8",
+    "__props": "__props---physical-ai-humanoid-book-blog-authors-834-a01"
+  },
+  "/physical-ai-humanoid-book/blog/authors/all-sebastien-lorber-articles-ac1": {
+    "__comp": "__comp---theme-blog-pages-blog-authors-posts-page-33-f-bd5",
+    "__context": {
+      "data": {
+        "blogMetadata": "blogMetadata---physical-ai-humanoid-book-blog-authorsace-b9f"
+      },
+      "plugin": "plugin---physical-ai-humanoid-book-blog-369-074"
+    },
+    "items": [
+      {
+        "content": "content---physical-ai-humanoid-book-blog-766-446"
+      },
+      {
+        "content": "content---physical-ai-humanoid-book-blogf-4-f-2b9"
+      },
+      {
+        "content": "content---physical-ai-humanoid-book-blog-925-479"
+      }
+    ],
+    "sidebar": "sidebar---physical-ai-humanoid-book-blog-814-6e8",
+    "__props": "__props---physical-ai-humanoid-book-blog-authors-all-sebastien-lorber-articles-1-f-2-e72"
+  },
+  "/physical-ai-humanoid-book/blog/authors/yangshun-057": {
+    "__comp": "__comp---theme-blog-pages-blog-authors-posts-page-33-f-bd5",
+    "__context": {
+      "data": {
+        "blogMetadata": "blogMetadata---physical-ai-humanoid-book-blog-authorsace-b9f"
+      },
+      "plugin": "plugin---physical-ai-humanoid-book-blog-369-074"
+    },
+    "items": [
+      {
+        "content": "content---physical-ai-humanoid-book-blog-766-446"
+      },
+      {
+        "content": "content---physical-ai-humanoid-book-blog-871-161"
+      },
+      {
+        "content": "content---physical-ai-humanoid-book-blog-925-479"
+      }
+    ],
+    "sidebar": "sidebar---physical-ai-humanoid-book-blog-814-6e8",
+    "__props": "__props---physical-ai-humanoid-book-blog-authors-yangshun-063-be4"
+  },
+  "/physical-ai-humanoid-book/blog/first-blog-post-99b": {
+    "__comp": "__comp---theme-blog-post-pageccc-cab",
+    "__context": {
+      "data": {
+        "blogMetadata": "blogMetadata---physical-ai-humanoid-book-blog-authorsace-b9f"
+      },
+      "plugin": "plugin---physical-ai-humanoid-book-blog-369-074"
+    },
+    "sidebar": "sidebar---physical-ai-humanoid-book-blog-814-6e8",
+    "content": "content---physical-ai-humanoid-book-blog-first-blog-poste-27-578"
+  },
+  "/physical-ai-humanoid-book/blog/long-blog-post-b6e": {
+    "__comp": "__comp---theme-blog-post-pageccc-cab",
+    "__context": {
+      "data": {
+        "blogMetadata": "blogMetadata---physical-ai-humanoid-book-blog-authorsace-b9f"
+      },
+      "plugin": "plugin---physical-ai-humanoid-book-blog-369-074"
+    },
+    "sidebar": "sidebar---physical-ai-humanoid-book-blog-814-6e8",
+    "content": "content---physical-ai-humanoid-book-blog-long-blog-post-736-746"
+  },
+  "/physical-ai-humanoid-book/blog/mdx-blog-post-3b6": {
+    "__comp": "__comp---theme-blog-post-pageccc-cab",
+    "__context": {
+      "data": {
+        "blogMetadata": "blogMetadata---physical-ai-humanoid-book-blog-authorsace-b9f"
+      },
+      "plugin": "plugin---physical-ai-humanoid-book-blog-369-074"
+    },
+    "sidebar": "sidebar---physical-ai-humanoid-book-blog-814-6e8",
+    "content": "content---physical-ai-humanoid-book-blog-mdx-blog-post-593-b3b"
+  },
+  "/physical-ai-humanoid-book/blog/tags-ba1": {
+    "__comp": "__comp---theme-blog-tags-list-page-01-a-d0b",
+    "__context": {
+      "plugin": "plugin---physical-ai-humanoid-book-blog-369-074"
+    },
+    "sidebar": "sidebar---physical-ai-humanoid-book-blog-814-6e8",
+    "__props": "__props---physical-ai-humanoid-book-blog-tags-654-674"
+  },
+  "/physical-ai-humanoid-book/blog/tags/docusaurus-fac": {
+    "__comp": "__comp---theme-blog-tags-posts-page-687-b6c",
+    "__context": {
+      "plugin": "plugin---physical-ai-humanoid-book-blog-369-074"
+    },
+    "sidebar": "sidebar---physical-ai-humanoid-book-blog-814-6e8",
+    "items": [
+      {
+        "content": "content---physical-ai-humanoid-book-blog-766-446"
+      },
+      {
+        "content": "content---physical-ai-humanoid-book-blogf-4-f-2b9"
+      },
+      {
+        "content": "content---physical-ai-humanoid-book-blog-871-161"
+      },
+      {
+        "content": "content---physical-ai-humanoid-book-blog-925-479"
+      }
+    ],
+    "__props": "__props---physical-ai-humanoid-book-blog-tags-docusaurusac-7-d4f"
+  },
+  "/physical-ai-humanoid-book/blog/tags/facebook-479": {
+    "__comp": "__comp---theme-blog-tags-posts-page-687-b6c",
+    "__context": {
+      "plugin": "plugin---physical-ai-humanoid-book-blog-369-074"
+    },
+    "sidebar": "sidebar---physical-ai-humanoid-book-blog-814-6e8",
+    "items": [
+      {
+        "content": "content---physical-ai-humanoid-book-blog-766-446"
+      }
+    ],
+    "__props": "__props---physical-ai-humanoid-book-blog-tags-facebook-733-d2e"
+  },
+  "/physical-ai-humanoid-book/blog/tags/hello-0f5": {
+    "__comp": "__comp---theme-blog-tags-posts-page-687-b6c",
+    "__context": {
+      "plugin": "plugin---physical-ai-humanoid-book-blog-369-074"
+    },
+    "sidebar": "sidebar---physical-ai-humanoid-book-blog-814-6e8",
+    "items": [
+      {
+        "content": "content---physical-ai-humanoid-book-blog-766-446"
+      },
+      {
+        "content": "content---physical-ai-humanoid-book-blog-871-161"
+      }
+    ],
+    "__props": "__props---physical-ai-humanoid-book-blog-tags-hello-7-e-5-fcc"
+  },
+  "/physical-ai-humanoid-book/blog/tags/hola-2ff": {
+    "__comp": "__comp---theme-blog-tags-posts-page-687-b6c",
+    "__context": {
+      "plugin": "plugin---physical-ai-humanoid-book-blog-369-074"
+    },
+    "sidebar": "sidebar---physical-ai-humanoid-book-blog-814-6e8",
+    "items": [
+      {
+        "content": "content---physical-ai-humanoid-book-blog-925-479"
+      }
+    ],
+    "__props": "__props---physical-ai-humanoid-book-blog-tags-holaf-37-29b"
+  },
+  "/physical-ai-humanoid-book/blog/welcome-f25": {
+    "__comp": "__comp---theme-blog-post-pageccc-cab",
+    "__context": {
+      "data": {
+        "blogMetadata": "blogMetadata---physical-ai-humanoid-book-blog-authorsace-b9f"
+      },
+      "plugin": "plugin---physical-ai-humanoid-book-blog-369-074"
+    },
+    "sidebar": "sidebar---physical-ai-humanoid-book-blog-814-6e8",
+    "content": "content---physical-ai-humanoid-book-blog-welcomed-9-f-a34"
+  },
+  "/physical-ai-humanoid-book/markdown-page-234": {
+    "__comp": "__comp---theme-mdx-page-1-f-3-b90",
+    "__context": {
+      "plugin": "plugin---physical-ai-humanoid-book-markdown-pagea-74-e92"
+    },
+    "content": "content---physical-ai-humanoid-book-markdown-page-393-180"
+  },
+  "/physical-ai-humanoid-book/docs-8f3": {
+    "__comp": "__comp---theme-docs-root-5-e-9-0b6",
+    "__context": {
+      "plugin": "plugin---physical-ai-humanoid-book-docsaba-867"
+    }
+  },
+  "/physical-ai-humanoid-book/docs-47f": {
+    "__comp": "__comp---theme-doc-version-roota-7-b-5de",
+    "__props": "__props---physical-ai-humanoid-book-docsf-8-e-184"
+  },
+  "/physical-ai-humanoid-book/docs-daf": {
+    "__comp": "__comp---theme-doc-roota-94-67a"
+  },
+  "/physical-ai-humanoid-book/docs/ai-robot-brain/-6dc": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---physical-ai-humanoid-book-docs-ai-robot-brain-052-51f"
+  },
+  "/physical-ai-humanoid-book/docs/ai-robot-brain/isaac-ros-perception-888": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---physical-ai-humanoid-book-docs-ai-robot-brain-isaac-ros-perception-745-4b9"
+  },
+  "/physical-ai-humanoid-book/docs/ai-robot-brain/nav2-path-planning-171": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---physical-ai-humanoid-book-docs-ai-robot-brain-nav-2-path-planningae-8-197"
+  },
+  "/physical-ai-humanoid-book/docs/ai-robot-brain/nvidia-isaac-sim-62b": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---physical-ai-humanoid-book-docs-ai-robot-brain-nvidia-isaac-sim-3-a-2-336"
+  },
+  "/physical-ai-humanoid-book/docs/appendices/cloud-setup-d3a": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---physical-ai-humanoid-book-docs-appendices-cloud-setup-565-096"
+  },
+  "/physical-ai-humanoid-book/docs/appendices/hardware-guide-fa8": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---physical-ai-humanoid-book-docs-appendices-hardware-guide-781-fc4"
+  },
+  "/physical-ai-humanoid-book/docs/appendices/resources-20a": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---physical-ai-humanoid-book-docs-appendices-resourcesdb-3-e37"
+  },
+  "/physical-ai-humanoid-book/docs/appendices/troubleshooting-e9b": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---physical-ai-humanoid-book-docs-appendices-troubleshootingbd-6-c7f"
+  },
+  "/physical-ai-humanoid-book/docs/digital-twin/-4bc": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---physical-ai-humanoid-book-docs-digital-twin-e-3-e-2ff"
+  },
+  "/physical-ai-humanoid-book/docs/digital-twin/gazebo-fundamentals-cd3": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---physical-ai-humanoid-book-docs-digital-twin-gazebo-fundamentals-1-b-9-ba2"
+  },
+  "/physical-ai-humanoid-book/docs/digital-twin/physics-simulation-f69": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---physical-ai-humanoid-book-docs-digital-twin-physics-simulation-595-4ae"
+  },
+  "/physical-ai-humanoid-book/docs/digital-twin/unity-integration-925": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---physical-ai-humanoid-book-docs-digital-twin-unity-integration-821-4ec"
+  },
+  "/physical-ai-humanoid-book/docs/glossary-7e5": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---physical-ai-humanoid-book-docs-glossarye-74-8df"
+  },
+  "/physical-ai-humanoid-book/docs/instructor-guide-a68": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---physical-ai-humanoid-book-docs-instructor-guide-871-e86"
+  },
+  "/physical-ai-humanoid-book/docs/intro-376": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---physical-ai-humanoid-book-docs-intro-0-e-3-bde"
+  },
+  "/physical-ai-humanoid-book/docs/RAG_CHATBOT_INTEGRATION-4c2": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---physical-ai-humanoid-book-docs-rag-chatbot-integration-294-099"
+  },
+  "/physical-ai-humanoid-book/docs/robotic-nervous-system/-4b5": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---physical-ai-humanoid-book-docs-robotic-nervous-system-f-22-9c3"
+  },
+  "/physical-ai-humanoid-book/docs/robotic-nervous-system/introduction-physical-ai-9cd": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---physical-ai-humanoid-book-docs-robotic-nervous-system-introduction-physical-aic-83-dfe"
+  },
+  "/physical-ai-humanoid-book/docs/robotic-nervous-system/ros2-architecture-a99": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---physical-ai-humanoid-book-docs-robotic-nervous-system-ros-2-architecture-2-d-4-86d"
+  },
+  "/physical-ai-humanoid-book/docs/robotic-nervous-system/ros2-python-development-d94": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---physical-ai-humanoid-book-docs-robotic-nervous-system-ros-2-python-developmentd-85-6d6"
+  },
+  "/physical-ai-humanoid-book/docs/robotic-nervous-system/urdf-robot-modeling-4f4": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---physical-ai-humanoid-book-docs-robotic-nervous-system-urdf-robot-modeling-4-c-1-daf"
+  },
+  "/physical-ai-humanoid-book/docs/student-resources/ros2_python_cheat_sheet-60c": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---physical-ai-humanoid-book-docs-student-resources-ros-2-python-cheat-sheet-6-a-6-59d"
+  },
+  "/physical-ai-humanoid-book/docs/student-resources/vla_reference_card-aed": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---physical-ai-humanoid-book-docs-student-resources-vla-reference-card-6-ab-b84"
+  },
+  "/physical-ai-humanoid-book/docs/tutorial-basics/congratulations-aeb": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---physical-ai-humanoid-book-docs-tutorial-basics-congratulations-822-b0c"
+  },
+  "/physical-ai-humanoid-book/docs/tutorial-basics/create-a-blog-post-a88": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---physical-ai-humanoid-book-docs-tutorial-basics-create-a-blog-post-533-5f1"
+  },
+  "/physical-ai-humanoid-book/docs/tutorial-basics/create-a-document-530": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---physical-ai-humanoid-book-docs-tutorial-basics-create-a-document-1-e-4-aac"
+  },
+  "/physical-ai-humanoid-book/docs/tutorial-basics/create-a-page-999": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---physical-ai-humanoid-book-docs-tutorial-basics-create-a-page-5-c-8-2dd"
+  },
+  "/physical-ai-humanoid-book/docs/tutorial-basics/deploy-your-site-a93": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---physical-ai-humanoid-book-docs-tutorial-basics-deploy-your-sitef-55-6fd"
+  },
+  "/physical-ai-humanoid-book/docs/tutorial-basics/markdown-features-a66": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---physical-ai-humanoid-book-docs-tutorial-basics-markdown-features-18-c-51d"
+  },
+  "/physical-ai-humanoid-book/docs/tutorial-extras/manage-docs-versions-c97": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---physical-ai-humanoid-book-docs-tutorial-extras-manage-docs-versionsdff-c5f"
+  },
+  "/physical-ai-humanoid-book/docs/tutorial-extras/translate-your-site-42e": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---physical-ai-humanoid-book-docs-tutorial-extras-translate-your-sitee-44-db9"
+  },
+  "/physical-ai-humanoid-book/docs/video_embedding_instructions-b74": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---physical-ai-humanoid-book-docs-video-embedding-instructions-2-c-4-c48"
+  },
+  "/physical-ai-humanoid-book/docs/vision-language-action/-459": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---physical-ai-humanoid-book-docs-vision-language-action-ddd-e6b"
+  },
+  "/physical-ai-humanoid-book/docs/vision-language-action/capstone-autonomous-humanoid-8c8": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---physical-ai-humanoid-book-docs-vision-language-action-capstone-autonomous-humanoidda-0-8b2"
+  },
+  "/physical-ai-humanoid-book/docs/vision-language-action/llm-cognitive-planning-3b3": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---physical-ai-humanoid-book-docs-vision-language-action-llm-cognitive-planningc-65-2b9"
+  },
+  "/physical-ai-humanoid-book/docs/vision-language-action/voice-to-action-41e": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---physical-ai-humanoid-book-docs-vision-language-action-voice-to-actione-73-9c4"
+  },
+  "/physical-ai-humanoid-book/-914": {
+    "__comp": "__comp---site-src-pages-index-tsx-1-df-d3e",
+    "__context": {
+      "plugin": "plugin---physical-ai-humanoid-book-markdown-pagea-74-e92"
+    },
+    "config": "config---physical-ai-humanoid-book-5-e-9-e5a"
   }
 }

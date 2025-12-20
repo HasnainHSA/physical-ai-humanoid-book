@@ -5,10 +5,10 @@
   "source": "@site/docs/03-ai-robot-brain/10-nav2-path-planning.md",
   "sourceDirName": "03-ai-robot-brain",
   "slug": "/ai-robot-brain/nav2-path-planning",
-  "permalink": "/docs/ai-robot-brain/nav2-path-planning",
+  "permalink": "/physical-ai-humanoid-book/docs/ai-robot-brain/nav2-path-planning",
   "draft": false,
   "unlisted": false,
-  "editUrl": "https://github.com/specifykit/ai-native-book/tree/main/docs/03-ai-robot-brain/10-nav2-path-planning.md",
+  "editUrl": "https://github.com/HasnainHSA/physical-ai-humanoid-book/tree/main/docs/03-ai-robot-brain/10-nav2-path-planning.md",
   "tags": [],
   "version": "current",
   "sidebarPosition": 10,
@@ -16,10 +16,10 @@
   "sidebar": "mainSidebar",
   "previous": {
     "title": "Chapter 9: Isaac ROS Perception",
-    "permalink": "/docs/ai-robot-brain/isaac-ros-perception"
+    "permalink": "/physical-ai-humanoid-book/docs/ai-robot-brain/isaac-ros-perception"
   },
   "next": {
     "title": "Module 4: Vision-Language-Action",
-    "permalink": "/docs/vision-language-action/"
+    "permalink": "/physical-ai-humanoid-book/docs/vision-language-action/"
   }
 }

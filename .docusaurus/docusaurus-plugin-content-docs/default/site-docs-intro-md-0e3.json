@@ -5,10 +5,10 @@
   "source": "@site/docs/intro.md",
   "sourceDirName": ".",
   "slug": "/intro",
-  "permalink": "/docs/intro",
+  "permalink": "/physical-ai-humanoid-book/docs/intro",
   "draft": false,
   "unlisted": false,
-  "editUrl": "https://github.com/specifykit/ai-native-book/tree/main/docs/intro.md",
+  "editUrl": "https://github.com/HasnainHSA/physical-ai-humanoid-book/tree/main/docs/intro.md",
   "tags": [],
   "version": "current",
   "sidebarPosition": 1,
@@ -18,6 +18,6 @@
   "sidebar": "mainSidebar",
   "next": {
     "title": "Module 1: Building the Robot's Neural Network",
-    "permalink": "/docs/robotic-nervous-system/"
+    "permalink": "/physical-ai-humanoid-book/docs/robotic-nervous-system/"
   }
 }

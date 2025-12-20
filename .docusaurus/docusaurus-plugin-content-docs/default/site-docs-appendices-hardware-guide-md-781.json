@@ -5,20 +5,20 @@
   "source": "@site/docs/appendices/hardware-guide.md",
   "sourceDirName": "appendices",
   "slug": "/appendices/hardware-guide",
-  "permalink": "/docs/appendices/hardware-guide",
+  "permalink": "/physical-ai-humanoid-book/docs/appendices/hardware-guide",
   "draft": false,
   "unlisted": false,
-  "editUrl": "https://github.com/specifykit/ai-native-book/tree/main/docs/appendices/hardware-guide.md",
+  "editUrl": "https://github.com/HasnainHSA/physical-ai-humanoid-book/tree/main/docs/appendices/hardware-guide.md",
   "tags": [],
   "version": "current",
   "frontMatter": {},
   "sidebar": "mainSidebar",
   "previous": {
     "title": "Chapter 13: Capstone: Autonomous Humanoid",
-    "permalink": "/docs/vision-language-action/capstone-autonomous-humanoid"
+    "permalink": "/physical-ai-humanoid-book/docs/vision-language-action/capstone-autonomous-humanoid"
   },
   "next": {
     "title": "Troubleshooting Guide",
-    "permalink": "/docs/appendices/troubleshooting"
+    "permalink": "/physical-ai-humanoid-book/docs/appendices/troubleshooting"
   }
 }

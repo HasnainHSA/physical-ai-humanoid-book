@@ -5,16 +5,16 @@
   "source": "@site/docs/video_embedding_instructions.md",
   "sourceDirName": ".",
   "slug": "/video_embedding_instructions",
-  "permalink": "/docs/video_embedding_instructions",
+  "permalink": "/physical-ai-humanoid-book/docs/video_embedding_instructions",
   "draft": false,
   "unlisted": false,
-  "editUrl": "https://github.com/specifykit/ai-native-book/tree/main/docs/video_embedding_instructions.md",
+  "editUrl": "https://github.com/HasnainHSA/physical-ai-humanoid-book/tree/main/docs/video_embedding_instructions.md",
   "tags": [],
   "version": "current",
   "frontMatter": {},
   "sidebar": "mainSidebar",
   "previous": {
     "title": "Vision-Language-Action (VLA) Reference Card",
-    "permalink": "/docs/student-resources/vla_reference_card"
+    "permalink": "/physical-ai-humanoid-book/docs/student-resources/vla_reference_card"
   }
 }

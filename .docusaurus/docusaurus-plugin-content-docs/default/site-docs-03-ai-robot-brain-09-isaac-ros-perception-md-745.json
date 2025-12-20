@@ -5,10 +5,10 @@
   "source": "@site/docs/03-ai-robot-brain/09-isaac-ros-perception.md",
   "sourceDirName": "03-ai-robot-brain",
   "slug": "/ai-robot-brain/isaac-ros-perception",
-  "permalink": "/docs/ai-robot-brain/isaac-ros-perception",
+  "permalink": "/physical-ai-humanoid-book/docs/ai-robot-brain/isaac-ros-perception",
   "draft": false,
   "unlisted": false,
-  "editUrl": "https://github.com/specifykit/ai-native-book/tree/main/docs/03-ai-robot-brain/09-isaac-ros-perception.md",
+  "editUrl": "https://github.com/HasnainHSA/physical-ai-humanoid-book/tree/main/docs/03-ai-robot-brain/09-isaac-ros-perception.md",
   "tags": [],
   "version": "current",
   "sidebarPosition": 9,
@@ -16,10 +16,10 @@
   "sidebar": "mainSidebar",
   "previous": {
     "title": "Chapter 8: NVIDIA Isaac Sim",
-    "permalink": "/docs/ai-robot-brain/nvidia-isaac-sim"
+    "permalink": "/physical-ai-humanoid-book/docs/ai-robot-brain/nvidia-isaac-sim"
   },
   "next": {
     "title": "Chapter 10: Nav2 Path Planning",
-    "permalink": "/docs/ai-robot-brain/nav2-path-planning"
+    "permalink": "/physical-ai-humanoid-book/docs/ai-robot-brain/nav2-path-planning"
   }
 }

@@ -28,10 +28,10 @@ export default {
     },
     "experimental_router": "browser"
   },
-  "url": "https://hasnainHSA.github.io",
-  "baseUrl": "/",
-  "organizationName": "specifykit",
-  "projectName": "ai-native-book",
+  "url": "https://hasnainhsa.github.io",
+  "baseUrl": "/physical-ai-humanoid-book/",
+  "organizationName": "HasnainHSA",
+  "projectName": "physical-ai-humanoid-book",
   "onBrokenLinks": "throw",
   "i18n": {
     "defaultLocale": "en",
@@ -47,7 +47,7 @@ export default {
       {
         "docs": {
           "sidebarPath": "./sidebars.ts",
-          "editUrl": "https://github.com/specifykit/ai-native-book/tree/main/"
+          "editUrl": "https://github.com/HasnainHSA/physical-ai-humanoid-book/tree/main/"
         },
         "blog": {
           "showReadingTime": true,
@@ -58,7 +58,7 @@ export default {
             ],
             "xslt": true
           },
-          "editUrl": "https://github.com/specifykit/ai-native-book/tree/main/",
+          "editUrl": "https://github.com/HasnainHSA/physical-ai-humanoid-book/tree/main/",
           "onInlineTags": "warn",
           "onInlineAuthors": "warn",
           "onUntruncatedBlogPosts": "warn"
@@ -97,7 +97,7 @@ export default {
           "position": "left"
         },
         {
-          "href": "https://github.com/specifykit/ai-native-book",
+          "href": "https://github.com/HasnainHSA/physical-ai-humanoid-book",
           "label": "GitHub",
           "position": "right"
         }

@@ -5,20 +5,20 @@
   "source": "@site/docs/student-resources/vla_reference_card.md",
   "sourceDirName": "student-resources",
   "slug": "/student-resources/vla_reference_card",
-  "permalink": "/docs/student-resources/vla_reference_card",
+  "permalink": "/physical-ai-humanoid-book/docs/student-resources/vla_reference_card",
   "draft": false,
   "unlisted": false,
-  "editUrl": "https://github.com/specifykit/ai-native-book/tree/main/docs/student-resources/vla_reference_card.md",
+  "editUrl": "https://github.com/HasnainHSA/physical-ai-humanoid-book/tree/main/docs/student-resources/vla_reference_card.md",
   "tags": [],
   "version": "current",
   "frontMatter": {},
   "sidebar": "mainSidebar",
   "previous": {
     "title": "ROS 2 Python Cheat Sheet",
-    "permalink": "/docs/student-resources/ros2_python_cheat_sheet"
+    "permalink": "/physical-ai-humanoid-book/docs/student-resources/ros2_python_cheat_sheet"
   },
   "next": {
     "title": "Video Embedding Instructions",
-    "permalink": "/docs/video_embedding_instructions"
+    "permalink": "/physical-ai-humanoid-book/docs/video_embedding_instructions"
   }
 }

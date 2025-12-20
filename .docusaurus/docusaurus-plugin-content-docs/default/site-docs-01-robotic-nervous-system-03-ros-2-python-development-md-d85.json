@@ -5,10 +5,10 @@
   "source": "@site/docs/01-robotic-nervous-system/03-ros2-python-development.md",
   "sourceDirName": "01-robotic-nervous-system",
   "slug": "/robotic-nervous-system/ros2-python-development",
-  "permalink": "/docs/robotic-nervous-system/ros2-python-development",
+  "permalink": "/physical-ai-humanoid-book/docs/robotic-nervous-system/ros2-python-development",
   "draft": false,
   "unlisted": false,
-  "editUrl": "https://github.com/specifykit/ai-native-book/tree/main/docs/01-robotic-nervous-system/03-ros2-python-development.md",
+  "editUrl": "https://github.com/HasnainHSA/physical-ai-humanoid-book/tree/main/docs/01-robotic-nervous-system/03-ros2-python-development.md",
   "tags": [],
   "version": "current",
   "sidebarPosition": 3,
@@ -16,10 +16,10 @@
   "sidebar": "mainSidebar",
   "previous": {
     "title": "Chapter 2: ROS 2 Structural Framework",
-    "permalink": "/docs/robotic-nervous-system/ros2-architecture"
+    "permalink": "/physical-ai-humanoid-book/docs/robotic-nervous-system/ros2-architecture"
   },
   "next": {
     "title": "Chapter 4: Robot Specification with URDF",
-    "permalink": "/docs/robotic-nervous-system/urdf-robot-modeling"
+    "permalink": "/physical-ai-humanoid-book/docs/robotic-nervous-system/urdf-robot-modeling"
   }
 }
