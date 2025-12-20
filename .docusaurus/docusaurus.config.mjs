@@ -28,7 +28,7 @@ export default {
     },
     "experimental_router": "browser"
   },
-  "url": "https://github.com",
+  "url": "https://hasnainHSA.github.io",
   "baseUrl": "/",
   "organizationName": "specifykit",
   "projectName": "ai-native-book",
@@ -79,8 +79,10 @@ export default {
     "navbar": {
       "title": "Physical AI Book",
       "logo": {
-        "alt": "My Site Logo",
-        "src": "img/logo.svg"
+        "alt": "Physical AI Book Logo",
+        "src": "img/logo.svg",
+        "width": 32,
+        "height": 32
       },
       "items": [
         {

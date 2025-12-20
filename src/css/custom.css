@@ -207,35 +207,39 @@ button,
 }
 
 /* ============================================
-   NAVBAR STYLING
+   NAVBAR STYLING - FIXED Z-INDEX
    ============================================ */
 
+/* Force navbar to always be on top */
+nav.navbar,
 .navbar {
-  background: var(--glass-bg);
-  backdrop-filter: blur(20px);
-  -webkit-backdrop-filter: blur(20px);
-  border-bottom: 1px solid var(--glass-border);
-  box-shadow: var(--shadow-sm);
-  padding: 0.5rem 0;
+  position: fixed !important;
+  top: 0 !important;
+  left: 0 !important;
+  right: 0 !important;
+  z-index: 9999 !important;
+  background: rgba(255, 255, 255, 0.98) !important;
+  backdrop-filter: blur(20px) !important;
+  -webkit-backdrop-filter: blur(20px) !important;
+  border-bottom: 1px solid rgba(255, 149, 0, 0.15) !important;
+  box-shadow: 0 2px 20px rgba(0, 0, 0, 0.1) !important;
+  height: auto !important;
+  padding: 0.5rem 0 !important;
 }
 
-.navbar__title {
-  font-weight: 700;
-  font-size: 1.2rem;
-  background: var(--gradient-primary);
-  -webkit-background-clip: text;
-  -webkit-text-fill-color: transparent;
-  background-clip: text;
+[data-theme='dark'] nav.navbar,
+[data-theme='dark'] .navbar {
+  background: rgba(15, 15, 15, 0.98) !important;
+  border-bottom: 1px solid rgba(255, 149, 0, 0.2) !important;
 }
 
-.navbar__link {
-  font-weight: 500;
-  transition: all 0.3s ease;
+/* Add padding to body to account for fixed navbar */
+html {
+  scroll-padding-top: 80px;
 }
 
-.navbar__link:hover {
-  color: var(--ifm-color-primary);
-  transform: translateY(-2px);
+.main-wrapper {
+  padding-top: 60px;
 }
 
 /* ============================================
@@ -390,67 +394,255 @@ pre[class*="language-"] {
 }
 
 /* Inline code styling */
-:not(pre) > code[class*="language-"] {
+:not(pre)>code[class*="language-"] {
   background: rgba(255, 149, 0, 0.1);
   color: var(--ifm-color-primary-dark);
   padding: 0.2em 0.4em;
   border-radius: 3px;
 }
 
-[data-theme='dark'] :not(pre) > code[class*="language-"] {
+[data-theme='dark'] :not(pre)>code[class*="language-"] {
   background: rgba(255, 149, 0, 0.2);
   color: var(--ifm-color-primary-light);
 }
 
 /* ============================================
-   SIDEBAR STYLING
+   SIDEBAR STYLING - CHAPTER NAVIGATION
+   Requirements: 3.1, 3.2, 3.3, 3.4
    ============================================ */
 
+/* Base sidebar menu container */
 .menu {
   padding: 1rem;
+  font-family: var(--ifm-font-family-base);
 }
 
+/* Sidebar menu list - chapter hierarchy */
+.menu__list {
+  margin: 0;
+  padding-left: 0;
+  list-style: none;
+}
+
+/* Nested menu lists for sub-chapters */
+.menu__list .menu__list {
+  padding-left: 1rem;
+  margin-top: 0.25rem;
+  border-left: 2px solid rgba(255, 149, 0, 0.15);
+  margin-left: 0.75rem;
+}
+
+[data-theme='dark'] .menu__list .menu__list {
+  border-left-color: rgba(255, 149, 0, 0.25);
+}
+
+/* Menu list items */
+.menu__list-item {
+  margin-bottom: 0.125rem;
+}
+
+/* Base link styling */
 .menu__link {
+  display: flex;
+  align-items: center;
   border-radius: 8px;
   transition: all 0.3s ease;
   padding: 0.5rem 0.75rem;
   font-size: 0.95rem;
+  color: var(--ifm-font-color-base);
+  text-decoration: none;
+  position: relative;
 }
 
+/* Link hover state */
 .menu__link:hover {
   background: var(--glass-bg);
   color: var(--ifm-color-primary);
+  text-decoration: none;
 }
 
+/* Active section highlighting - Requirement 3.3 */
 .menu__link--active {
-  background: var(--gradient-primary);
-  color: white;
+  background: var(--gradient-primary) !important;
+  color: white !important;
   font-weight: 600;
+  box-shadow: 0 2px 8px rgba(255, 149, 0, 0.3);
 }
 
-/* Mobile Sidebar */
+.menu__link--active:hover {
+  background: var(--gradient-primary) !important;
+  color: white !important;
+  box-shadow: 0 4px 12px rgba(255, 149, 0, 0.4);
+}
+
+/* Sublist active indicator - shows which category contains active item */
+.menu__link--sublist-caret.menu__link--active,
+.menu__list-item--collapsed > .menu__link--sublist-caret {
+  background: transparent !important;
+  color: var(--ifm-font-color-base) !important;
+  box-shadow: none;
+}
+
+.menu__link--sublist-caret.menu__link--active:hover {
+  background: var(--glass-bg) !important;
+  color: var(--ifm-color-primary) !important;
+}
+
+/* Category/Chapter headers with collapsible functionality - Requirement 3.4 */
+.menu__link--sublist-caret {
+  font-weight: 600;
+  font-size: 0.9rem;
+  color: var(--ifm-font-color-base);
+  padding-right: 2rem;
+}
+
+/* Caret/arrow icon for collapsible categories */
+.menu__caret {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 24px;
+  height: 24px;
+  margin-left: auto;
+  transition: transform 0.25s ease;
+}
+
+.menu__caret::before {
+  content: '';
+  border-style: solid;
+  border-width: 0.15rem 0.15rem 0 0;
+  border-color: var(--ifm-color-primary);
+  width: 0.5rem;
+  height: 0.5rem;
+  transform: rotate(135deg);
+  transition: transform 0.25s ease, border-color 0.25s ease;
+}
+
+/* Collapsed state - rotate caret */
+.menu__list-item--collapsed .menu__caret::before {
+  transform: rotate(45deg);
+}
+
+/* Hide nested list when collapsed */
+.menu__list-item--collapsed > .menu__list {
+  display: none;
+}
+
+/* Category link hover */
+.menu__link--sublist-caret:hover {
+  background: rgba(255, 149, 0, 0.08);
+  color: var(--ifm-color-primary);
+}
+
+.menu__link--sublist-caret:hover .menu__caret::before {
+  border-color: var(--ifm-color-primary-dark);
+}
+
+/* Expanded category styling */
+.menu__list-item:not(.menu__list-item--collapsed) > .menu__link--sublist-caret {
+  color: var(--ifm-color-primary);
+}
+
+/* Category label styling for module headers */
+.theme-doc-sidebar-item-category > .menu__list-item-collapsible > .menu__link {
+  font-weight: 700;
+  font-size: 0.85rem;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  color: var(--ifm-color-primary);
+  padding: 0.625rem 0.75rem;
+  margin-top: 0.5rem;
+}
+
+/* First category doesn't need top margin */
+.theme-doc-sidebar-item-category:first-child > .menu__list-item-collapsible > .menu__link {
+  margin-top: 0;
+}
+
+/* Sidebar scrollbar styling */
+.menu::-webkit-scrollbar {
+  width: 6px;
+}
+
+.menu::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.menu::-webkit-scrollbar-thumb {
+  background: rgba(255, 149, 0, 0.3);
+  border-radius: 3px;
+}
+
+.menu::-webkit-scrollbar-thumb:hover {
+  background: rgba(255, 149, 0, 0.5);
+}
+
+/* Dark mode sidebar adjustments */
+[data-theme='dark'] .menu__link {
+  color: rgba(255, 255, 255, 0.85);
+}
+
+[data-theme='dark'] .menu__link:hover {
+  background: rgba(255, 149, 0, 0.12);
+  color: var(--ifm-color-primary-light);
+}
+
+[data-theme='dark'] .menu__link--active {
+  background: var(--gradient-primary) !important;
+  color: white !important;
+}
+
+[data-theme='dark'] .menu__link--sublist-caret {
+  color: rgba(255, 255, 255, 0.9);
+}
+
+[data-theme='dark'] .menu__caret::before {
+  border-color: var(--ifm-color-primary-light);
+}
+
+/* ============================================
+   DOCUMENTATION SIDEBAR - MOBILE TOGGLE
+   Requirements: 3.1, 3.2
+   ============================================ */
+
+/* Desktop: Sidebar displays chapter hierarchy on left side - Requirement 3.1 */
+@media (min-width: 997px) {
+  .theme-doc-sidebar-container {
+    position: sticky;
+    top: calc(var(--ifm-navbar-height) + 1rem);
+    height: calc(100vh - var(--ifm-navbar-height) - 2rem);
+    overflow-y: auto;
+    padding-right: 0.5rem;
+  }
+}
+
+/* Mobile Sidebar - Requirement 3.2 */
 @media (max-width: 996px) {
+  /* Documentation sidebar container */
   .theme-doc-sidebar-container {
     position: fixed;
     top: var(--ifm-navbar-height);
     left: 0;
     bottom: 0;
     width: 280px;
+    max-width: 85vw;
     background: var(--ifm-background-color);
     z-index: 100;
     overflow-y: auto;
     -webkit-overflow-scrolling: touch;
     transform: translateX(-100%);
-    transition: transform 0.3s ease;
+    transition: transform 0.3s cubic-bezier(0.4, 0, 0.2, 1);
     box-shadow: 2px 0 8px rgba(0, 0, 0, 0.1);
   }
 
+  /* Sidebar visible state */
   .theme-doc-sidebar-container[data-hidden="false"] {
     transform: translateX(0);
   }
 
   [data-theme='dark'] .theme-doc-sidebar-container {
-    box-shadow: 2px 0 8px rgba(0, 0, 0, 0.3);
+    box-shadow: 2px 0 12px rgba(0, 0, 0, 0.3);
+    background: var(--ifm-background-color);
   }
 
   /* Sidebar Backdrop */
@@ -473,6 +665,45 @@ pre[class*="language-"] {
   .docSidebarContainer_node_modules-\@docusaurus-theme-classic-lib-theme-DocPage-Layout-Sidebar-styles-module[data-hidden="false"]::before {
     opacity: 1;
     pointer-events: auto;
+  }
+
+  /* Mobile sidebar toggle button styling */
+  button[class*="sidebarButton"],
+  .theme-doc-sidebar-menu button {
+    display: flex !important;
+    align-items: center;
+    justify-content: center;
+    width: 40px;
+    height: 40px;
+    border-radius: 8px;
+    background: rgba(255, 149, 0, 0.1);
+    border: 1px solid rgba(255, 149, 0, 0.2);
+    color: var(--ifm-color-primary);
+    transition: all 0.3s ease;
+  }
+
+  button[class*="sidebarButton"]:hover,
+  .theme-doc-sidebar-menu button:hover {
+    background: rgba(255, 149, 0, 0.2);
+    transform: scale(1.05);
+  }
+
+  /* Collapse button in sidebar */
+  .theme-doc-sidebar-container button[class*="collapseSidebarButton"] {
+    position: absolute;
+    top: 0.5rem;
+    right: 0.5rem;
+    width: 32px;
+    height: 32px;
+    border-radius: 6px;
+    background: rgba(255, 149, 0, 0.1);
+    border: none;
+    cursor: pointer;
+    transition: all 0.3s ease;
+  }
+
+  .theme-doc-sidebar-container button[class*="collapseSidebarButton"]:hover {
+    background: rgba(255, 149, 0, 0.2);
   }
 }
 
@@ -541,53 +772,67 @@ pre[class*="language-"] {
    PREMIUM NAVBAR ENHANCEMENTS
    ============================================ */
 
-.navbar {
-  background: rgba(255, 255, 255, 0.95);
-  backdrop-filter: blur(20px);
-  -webkit-backdrop-filter: blur(20px);
-  border-bottom: 1px solid rgba(255, 149, 0, 0.1);
-  box-shadow: 0 2px 20px rgba(255, 149, 0, 0.08);
-  padding: 0.75rem 0;
-  position: sticky;
-  top: 0;
-  z-index: 1000;
-}
-
-[data-theme='dark'] .navbar {
-  background: rgba(10, 10, 10, 0.95);
-  border-bottom: 1px solid rgba(255, 149, 0, 0.2);
-}
-
 .navbar__inner {
-  padding: 0 2rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 1.5rem;
+  max-width: 1400px;
+  margin: 0 auto;
+  width: 100%;
+}
+
+.navbar__items {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.navbar__items--right {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
 }
 
 .navbar__brand {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
   transition: transform 0.3s ease;
+  text-decoration: none;
 }
 
 .navbar__brand:hover {
-  transform: scale(1.05);
+  transform: scale(1.02);
 }
 
 .navbar__logo {
   height: 36px;
-  margin-right: 0.75rem;
-  filter: drop-shadow(0 2px 4px rgba(255, 149, 0, 0.3));
+  width: 36px;
+  display: block;
+  object-fit: contain;
+}
+
+/* Hide alt text when image loads */
+.navbar__logo img {
+  height: 100%;
+  width: 100%;
+  object-fit: contain;
 }
 
 .navbar__title {
   font-weight: 800;
-  font-size: 1.3rem;
+  font-size: 1.2rem;
   background: linear-gradient(135deg, #ffd700 0%, #ff9500 50%, #ff6b00 100%);
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
   background-clip: text;
   letter-spacing: -0.5px;
+  white-space: nowrap;
 }
 
 .navbar__item {
-  padding: 0 0.5rem;
+  padding: 0;
 }
 
 .navbar__link {
@@ -595,29 +840,17 @@ pre[class*="language-"] {
   font-size: 0.95rem;
   padding: 0.5rem 1rem;
   border-radius: 8px;
-  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
-  position: relative;
-}
-
-.navbar__link::after {
-  content: '';
-  position: absolute;
-  bottom: 0;
-  left: 50%;
-  width: 0;
-  height: 2px;
-  background: var(--gradient-primary);
   transition: all 0.3s ease;
-  transform: translateX(-50%);
-}
-
-.navbar__link:hover::after {
-  width: 80%;
+  color: var(--ifm-font-color-base);
+  text-decoration: none;
+  display: inline-flex;
+  align-items: center;
 }
 
 .navbar__link:hover {
   color: var(--ifm-color-primary);
-  background: rgba(255, 149, 0, 0.05);
+  background: rgba(255, 149, 0, 0.08);
+  text-decoration: none;
 }
 
 .navbar__link--active {
@@ -625,102 +858,454 @@ pre[class*="language-"] {
   font-weight: 700;
 }
 
-.navbar__link--active::after {
-  width: 80%;
-}
-
 /* GitHub Link Special Styling */
-.navbar__item--right .navbar__link {
-  background: var(--gradient-primary);
-  color: white;
+.navbar__items--right .navbar__link[href*="github"] {
+  background: linear-gradient(135deg, #ffd700 0%, #ff9500 50%, #ff6b00 100%);
+  color: white !important;
   padding: 0.5rem 1.25rem;
   border-radius: 20px;
   font-weight: 600;
   box-shadow: 0 4px 12px rgba(255, 149, 0, 0.3);
 }
 
-.navbar__item--right .navbar__link:hover {
+.navbar__items--right .navbar__link[href*="github"]:hover {
   transform: translateY(-2px);
   box-shadow: 0 6px 16px rgba(255, 149, 0, 0.4);
+  background: linear-gradient(135deg, #ffdb4d 0%, #ffa31a 50%, #ff7b1a 100%);
 }
 
-.navbar__item--right .navbar__link::after {
-  display: none;
-}
-
-/* Dark Mode Toggle */
-.navbar__toggle {
-  transition: transform 0.3s ease;
-}
-
-.navbar__toggle:hover {
-  transform: rotate(180deg);
-}
-
-/* Mobile Menu - Enhanced */
-.navbar-sidebar {
-  background: rgba(255, 255, 255, 0.98);
-  backdrop-filter: blur(20px);
-  -webkit-backdrop-filter: blur(20px);
-  position: fixed;
-  top: 0;
-  right: 0;
-  bottom: 0;
-  width: 100%;
-  max-width: 350px;
-  z-index: 9999;
-  overflow-y: auto;
-  -webkit-overflow-scrolling: touch;
-}
-
-[data-theme='dark'] .navbar-sidebar {
-  background: rgba(10, 10, 10, 0.98);
-}
-
-.navbar-sidebar__brand {
-  box-shadow: 0 1px 0 rgba(255, 149, 0, 0.1);
-  padding: 1rem;
-  position: sticky;
-  top: 0;
-  background: inherit;
-  z-index: 1;
-}
-
-.navbar-sidebar__items {
-  padding: 1rem;
-}
-
-.navbar-sidebar__item {
-  margin-bottom: 0.5rem;
-}
-
-/* Mobile Sidebar Backdrop */
-.navbar-sidebar__backdrop {
-  position: fixed;
-  top: 0;
-  left: 0;
-  right: 0;
-  bottom: 0;
-  background: rgba(0, 0, 0, 0.5);
-  z-index: 9998;
-  backdrop-filter: blur(4px);
-  -webkit-backdrop-filter: blur(4px);
-}
-
-/* Mobile Menu Toggle */
-.navbar__toggle {
-  width: 40px;
-  height: 40px;
+/* Color Mode Toggle */
+.navbar__items--right button[class*="colorMode"],
+.navbar__items--right .clean-btn[class*="toggle"] {
+  width: 36px;
+  height: 36px;
   padding: 0;
   display: flex;
   align-items: center;
   justify-content: center;
   border-radius: 8px;
   transition: all 0.3s ease;
+  background: transparent;
+  border: none;
+  cursor: pointer;
+}
+
+.navbar__items--right button[class*="colorMode"]:hover,
+.navbar__items--right .clean-btn[class*="toggle"]:hover {
+  background: rgba(255, 149, 0, 0.1);
+}
+
+/* Hamburger Menu Toggle Button - Base styles (hidden by default on desktop) */
+.navbar__toggle {
+  display: none !important;
+  width: 40px;
+  height: 40px;
+  padding: 8px;
+  border: none;
+  background: transparent;
+  cursor: pointer;
+  border-radius: 8px;
+  transition: all 0.3s ease;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
 }
 
 .navbar__toggle:hover {
   background: rgba(255, 149, 0, 0.1);
+}
+
+/* Hamburger icon base styling */
+.navbar__toggle svg {
+  width: 24px;
+  height: 24px;
+  color: var(--ifm-color-primary);
+  transition: color 0.3s ease, transform 0.3s ease;
+}
+
+/* ============================================
+   DESKTOP NAVBAR (> 996px) - Hide hamburger, show all links
+   ============================================ */
+@media screen and (min-width: 997px) {
+  /* Explicitly hide hamburger menu on desktop */
+  .navbar__toggle {
+    display: none !important;
+  }
+
+  /* Ensure all navigation links are visible inline */
+  .navbar__items {
+    display: flex !important;
+    align-items: center;
+  }
+
+  .navbar__items .navbar__item,
+  .navbar__items .navbar__link {
+    display: flex !important;
+  }
+
+  /* Proper horizontal spacing between nav items */
+  .navbar__items:not(.navbar__items--right) {
+    gap: 0.25rem;
+  }
+
+  .navbar__items--right {
+    gap: 0.75rem;
+    margin-left: auto;
+  }
+
+  /* Navigation link styling for desktop */
+  .navbar__link {
+    padding: 0.5rem 1rem;
+    margin: 0 0.125rem;
+  }
+
+  /* Ensure GitHub button is visible on desktop with gradient styling */
+  .navbar__items--right .navbar__link[href*="github"] {
+    display: inline-flex !important;
+    background: linear-gradient(135deg, #ffd700 0%, #ff9500 50%, #ff6b00 100%);
+    color: white !important;
+    padding: 0.5rem 1.25rem;
+    border-radius: 20px;
+    font-weight: 600;
+    box-shadow: 0 4px 12px rgba(255, 149, 0, 0.3);
+    margin-left: 0.5rem;
+  }
+
+  .navbar__items--right .navbar__link[href*="github"]:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 16px rgba(255, 149, 0, 0.4);
+    background: linear-gradient(135deg, #ffdb4d 0%, #ffa31a 50%, #ff7b1a 100%);
+  }
+}
+
+/* ============================================
+   MOBILE NAVBAR (≤ 996px) - Show hamburger menu
+   Requirements: 2.1, 2.3, 4.3
+   ============================================ */
+@media screen and (max-width: 996px) {
+  /* Show hamburger menu toggle button on mobile */
+  .navbar__toggle {
+    display: flex !important;
+    width: 40px;
+    height: 40px;
+    padding: 8px;
+    border: none;
+    background: transparent;
+    cursor: pointer;
+    border-radius: 8px;
+    transition: all 0.3s ease;
+    align-items: center;
+    justify-content: center;
+    order: 10; /* Ensure it appears on the right side */
+  }
+
+  /* Hamburger icon styling to match theme colors */
+  .navbar__toggle svg {
+    width: 24px;
+    height: 24px;
+    color: var(--ifm-color-primary);
+    transition: color 0.3s ease;
+  }
+
+  /* Hover state for hamburger menu */
+  .navbar__toggle:hover {
+    background: rgba(255, 149, 0, 0.1);
+  }
+
+  .navbar__toggle:hover svg {
+    color: var(--ifm-color-primary-dark);
+  }
+
+  /* Active/pressed state */
+  .navbar__toggle:active {
+    background: rgba(255, 149, 0, 0.15);
+    transform: scale(0.95);
+  }
+
+  /* Focus state for accessibility */
+  .navbar__toggle:focus {
+    outline: 2px solid var(--ifm-color-primary);
+    outline-offset: 2px;
+  }
+
+  .navbar__toggle:focus:not(:focus-visible) {
+    outline: none;
+  }
+
+  /* ============================================
+     HIDE INLINE NAVIGATION LINKS ON MOBILE
+     Requirements: 2.3
+     - Hide Docs, Blog, and GitHub links from navbar
+     - Keep logo, title, and color mode toggle visible
+     ============================================ */
+  
+  /* Hide all navigation links in the left navbar section (Docs, Blog) */
+  .navbar__items:not(.navbar__items--right) .navbar__link {
+    display: none !important;
+  }
+
+  /* Hide all navbar items in the left section except the brand/logo */
+  .navbar__items:not(.navbar__items--right) .navbar__item {
+    display: none !important;
+  }
+
+  /* Keep the navbar brand (logo + title) visible */
+  .navbar__brand {
+    display: flex !important;
+  }
+
+  /* Hide GitHub link on mobile (it will be accessible in sidebar) */
+  .navbar__items--right .navbar__link[href*="github"] {
+    display: none !important;
+  }
+
+  /* Hide any other navigation links on the right side except color mode toggle */
+  .navbar__items--right .navbar__item.navbar__link {
+    display: none !important;
+  }
+
+  /* Keep color mode toggle visible on mobile */
+  .navbar__items--right button[class*="colorMode"],
+  .navbar__items--right .clean-btn[class*="toggle"],
+  .navbar__items--right [class*="colorModeToggle"] {
+    display: flex !important;
+  }
+
+  /* Ensure right navbar items container stays visible for toggle and hamburger */
+  .navbar__items--right {
+    display: flex !important;
+    align-items: center;
+    gap: 0.5rem;
+  }
+}
+
+/* Dark mode hamburger icon styling */
+[data-theme='dark'] .navbar__toggle svg {
+  color: var(--ifm-color-primary-light);
+}
+
+[data-theme='dark'] .navbar__toggle:hover {
+  background: rgba(255, 184, 77, 0.15);
+}
+
+[data-theme='dark'] .navbar__toggle:hover svg {
+  color: var(--ifm-color-primary);
+}
+
+/* ============================================
+   MOBILE SIDEBAR MENU - GLASSMORPHISM EFFECT
+   Requirements: 2.2, 2.4, 4.2, 4.4
+   ============================================ */
+
+/* Slide-out panel with glassmorphism effect */
+.navbar-sidebar {
+  position: fixed !important;
+  top: 0 !important;
+  right: 0 !important;
+  bottom: 0 !important;
+  left: auto !important;
+  width: 300px !important;
+  max-width: 85vw !important;
+  /* Glassmorphism effect - frosted glass appearance */
+  background: rgba(255, 255, 255, 0.85) !important;
+  backdrop-filter: blur(20px) saturate(180%) !important;
+  -webkit-backdrop-filter: blur(20px) saturate(180%) !important;
+  /* Glass border effect */
+  border-left: 1px solid rgba(255, 255, 255, 0.3) !important;
+  z-index: 99999 !important;
+  /* Initial state - hidden off-screen */
+  transform: translateX(100%);
+  /* Smooth open/close animation with cubic-bezier easing */
+  transition: transform 0.35s cubic-bezier(0.4, 0, 0.2, 1),
+              box-shadow 0.35s cubic-bezier(0.4, 0, 0.2, 1) !important;
+  overflow-y: auto;
+  -webkit-overflow-scrolling: touch;
+  /* Subtle shadow for depth */
+  box-shadow: -8px 0 40px rgba(0, 0, 0, 0.15),
+              -2px 0 10px rgba(255, 149, 0, 0.1) !important;
+}
+
+/* Dark mode glassmorphism */
+[data-theme='dark'] .navbar-sidebar {
+  background: rgba(20, 20, 20, 0.9) !important;
+  backdrop-filter: blur(20px) saturate(150%) !important;
+  -webkit-backdrop-filter: blur(20px) saturate(150%) !important;
+  border-left: 1px solid rgba(255, 149, 0, 0.15) !important;
+  box-shadow: -8px 0 40px rgba(0, 0, 0, 0.4),
+              -2px 0 10px rgba(255, 149, 0, 0.15) !important;
+}
+
+/* Sidebar visible state with enhanced shadow */
+.navbar-sidebar--show {
+  transform: translateX(0) !important;
+  box-shadow: -12px 0 50px rgba(0, 0, 0, 0.25),
+              -4px 0 15px rgba(255, 149, 0, 0.15) !important;
+}
+
+[data-theme='dark'] .navbar-sidebar--show {
+  box-shadow: -12px 0 50px rgba(0, 0, 0, 0.5),
+              -4px 0 15px rgba(255, 149, 0, 0.2) !important;
+}
+
+/* Sidebar header/brand area with glass effect */
+.navbar-sidebar__brand {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 1rem 1.25rem;
+  /* Subtle gradient border at bottom */
+  border-bottom: 1px solid rgba(255, 149, 0, 0.2);
+  /* Sticky header with glass effect */
+  background: rgba(255, 255, 255, 0.5);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  position: sticky;
+  top: 0;
+  z-index: 1;
+}
+
+[data-theme='dark'] .navbar-sidebar__brand {
+  background: rgba(20, 20, 20, 0.7);
+  border-bottom: 1px solid rgba(255, 149, 0, 0.25);
+}
+
+/* Close button with hover animation */
+.navbar-sidebar__close {
+  width: 36px;
+  height: 36px;
+  padding: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: none;
+  background: rgba(255, 149, 0, 0.1);
+  border-radius: 10px;
+  cursor: pointer;
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.navbar-sidebar__close:hover {
+  background: rgba(255, 149, 0, 0.2);
+  transform: rotate(90deg) scale(1.05);
+}
+
+.navbar-sidebar__close:active {
+  transform: rotate(90deg) scale(0.95);
+}
+
+.navbar-sidebar__close svg {
+  width: 20px;
+  height: 20px;
+  color: var(--ifm-font-color-base);
+  transition: color 0.3s ease;
+}
+
+.navbar-sidebar__close:hover svg {
+  color: var(--ifm-color-primary);
+}
+
+/* Sidebar items container */
+.navbar-sidebar__items {
+  padding: 1rem;
+}
+
+.navbar-sidebar__item {
+  margin-bottom: 0.25rem;
+  /* Staggered animation for menu items */
+  animation: slideInFromRight 0.3s ease forwards;
+  opacity: 0;
+}
+
+/* Staggered animation delays for menu items */
+.navbar-sidebar__item:nth-child(1) { animation-delay: 0.05s; }
+.navbar-sidebar__item:nth-child(2) { animation-delay: 0.1s; }
+.navbar-sidebar__item:nth-child(3) { animation-delay: 0.15s; }
+.navbar-sidebar__item:nth-child(4) { animation-delay: 0.2s; }
+.navbar-sidebar__item:nth-child(5) { animation-delay: 0.25s; }
+.navbar-sidebar__item:nth-child(6) { animation-delay: 0.3s; }
+
+@keyframes slideInFromRight {
+  from {
+    opacity: 0;
+    transform: translateX(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+/* Menu links with glass hover effect */
+.navbar-sidebar__items .menu__link {
+  display: flex;
+  align-items: center;
+  width: 100%;
+  padding: 0.875rem 1rem;
+  border-radius: 12px;
+  font-size: 1rem;
+  font-weight: 500;
+  color: var(--ifm-font-color-base);
+  text-decoration: none;
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  position: relative;
+  overflow: hidden;
+}
+
+/* Hover state with glass effect */
+.navbar-sidebar__items .menu__link:hover {
+  background: rgba(255, 149, 0, 0.12);
+  color: var(--ifm-color-primary);
+  transform: translateX(4px);
+}
+
+/* Active state with gradient */
+.navbar-sidebar__items .menu__link--active {
+  background: linear-gradient(135deg, #ffd700 0%, #ff9500 50%, #ff6b00 100%);
+  color: white;
+  font-weight: 600;
+  box-shadow: 0 4px 15px rgba(255, 149, 0, 0.3);
+}
+
+.navbar-sidebar__items .menu__link--active:hover {
+  transform: translateX(4px);
+  box-shadow: 0 6px 20px rgba(255, 149, 0, 0.4);
+}
+
+/* ============================================
+   BACKDROP OVERLAY - Requirements: 2.4
+   ============================================ */
+
+/* Backdrop overlay when sidebar is open */
+.navbar-sidebar__backdrop {
+  position: fixed !important;
+  top: 0 !important;
+  left: 0 !important;
+  right: 0 !important;
+  bottom: 0 !important;
+  /* Semi-transparent dark overlay */
+  background: rgba(0, 0, 0, 0.5) !important;
+  /* Blur effect for backdrop */
+  backdrop-filter: blur(4px) !important;
+  -webkit-backdrop-filter: blur(4px) !important;
+  z-index: 99998 !important;
+  /* Initial hidden state */
+  opacity: 0;
+  visibility: hidden;
+  /* Smooth fade animation */
+  transition: opacity 0.35s cubic-bezier(0.4, 0, 0.2, 1),
+              visibility 0.35s cubic-bezier(0.4, 0, 0.2, 1);
+  cursor: pointer;
+}
+
+[data-theme='dark'] .navbar-sidebar__backdrop {
+  background: rgba(0, 0, 0, 0.7) !important;
+}
+
+/* Backdrop visible state */
+.navbar-sidebar--show + .navbar-sidebar__backdrop,
+.navbar-sidebar__backdrop--show {
+  opacity: 1 !important;
+  visibility: visible !important;
 }
 
 /* ============================================
@@ -939,49 +1524,6 @@ pre[class*="language-"] {
 }
 
 @media screen and (max-width: 996px) {
-  .navbar {
-    padding: 0.5rem 0;
-  }
-
-  .navbar__inner {
-    padding: 0 1rem;
-  }
-
-  .navbar__title {
-    font-size: 1.1rem;
-  }
-
-  .navbar__logo {
-    height: 32px;
-  }
-
-  .navbar__link {
-    font-size: 0.9rem;
-    padding: 0.5rem 0.75rem;
-  }
-
-  .navbar__item--right .navbar__link {
-    padding: 0.5rem 1rem;
-    font-size: 0.9rem;
-  }
-
-  .navbar-sidebar {
-    width: 280px;
-  }
-
-  .navbar-sidebar__brand {
-    padding: 1rem;
-  }
-
-  .navbar-sidebar__items {
-    padding: 1rem;
-  }
-
-  .menu__link {
-    font-size: 0.95rem;
-    padding: 0.5rem 0.75rem;
-  }
-
   .footer {
     padding: 3rem 0 1.5rem;
   }
@@ -1004,27 +1546,6 @@ pre[class*="language-"] {
 }
 
 @media screen and (max-width: 768px) {
-  .navbar__title {
-    font-size: 1rem;
-  }
-
-  .navbar__logo {
-    height: 28px;
-  }
-
-  .navbar__item {
-    padding: 0 0.25rem;
-  }
-
-  .navbar__link {
-    font-size: 0.85rem;
-    padding: 0.4rem 0.6rem;
-  }
-
-  .navbar-sidebar {
-    width: 260px;
-  }
-
   .footer__title {
     font-size: 0.95rem;
   }
@@ -1039,47 +1560,6 @@ pre[class*="language-"] {
 }
 
 @media screen and (max-width: 576px) {
-  .navbar {
-    padding: 0.4rem 0;
-  }
-
-  .navbar__inner {
-    padding: 0 0.75rem;
-  }
-
-  .navbar__title {
-    font-size: 0.95rem;
-    letter-spacing: -0.3px;
-  }
-
-  .navbar__logo {
-    height: 26px;
-    margin-right: 0.5rem;
-  }
-
-  .navbar__toggle {
-    width: 32px;
-    height: 32px;
-  }
-
-  .navbar-sidebar {
-    width: 100%;
-    max-width: 300px;
-  }
-
-  .navbar-sidebar__brand {
-    padding: 0.875rem;
-  }
-
-  .navbar-sidebar__items {
-    padding: 0.875rem;
-  }
-
-  .menu__link {
-    font-size: 0.9rem;
-    padding: 0.5rem 0.625rem;
-  }
-
   .footer {
     padding: 2.5rem 0 1.25rem;
   }
@@ -1130,55 +1610,67 @@ pre[class*="language-"] {
 }
 
 /* ============================================
-   MOBILE NAVIGATION FIX
+   MOBILE NAVIGATION FIX - CRITICAL
    ============================================ */
 
-/* Ensure mobile menu is accessible */
-@media (max-width: 996px) {
-  /* Fix z-index stacking */
-  .navbar {
-    z-index: 1000;
+/* Ensure navbar is ALWAYS visible and on top */
+nav.navbar,
+.navbar,
+[class*="navbar"] {
+  z-index: 9999 !important;
+}
+
+/* Mobile sidebar must be above everything */
+.navbar-sidebar {
+  z-index: 99999 !important;
+}
+
+.navbar-sidebar__backdrop {
+  z-index: 99998 !important;
+}
+
+/* Responsive adjustments */
+@media screen and (max-width: 996px) {
+  .navbar__inner {
+    padding: 0 1rem;
+  }
+
+  .navbar__logo {
+    height: 32px;
+    width: 32px;
+  }
+
+  .navbar__title {
+    font-size: 1.1rem;
   }
 
   .navbar-sidebar {
-    z-index: 9999;
+    width: 280px !important;
+  }
+}
+
+@media screen and (max-width: 576px) {
+  .navbar__inner {
+    padding: 0 0.75rem;
   }
 
-  .navbar-sidebar__backdrop {
-    z-index: 9998;
+  .navbar__logo {
+    height: 28px;
+    width: 28px;
   }
 
-  /* Ensure menu items are clickable */
-  .navbar-sidebar__item {
-    position: relative;
-    z-index: 1;
+  .navbar__title {
+    font-size: 1rem;
   }
 
-  .navbar-sidebar__items .menu__link {
-    display: block;
-    width: 100%;
-    padding: 0.75rem 1rem;
-    color: var(--ifm-font-color-base);
-    text-decoration: none;
+  .navbar__toggle {
+    width: 36px;
+    height: 36px;
   }
 
-  /* Fix dropdown menus in mobile */
-  .navbar-sidebar__items .menu__list-item-collapsible {
-    position: relative;
-  }
-
-  .navbar-sidebar__items .menu__caret {
-    padding: 0.75rem;
-  }
-
-  /* Smooth transitions */
   .navbar-sidebar {
-    transition: transform 0.3s cubic-bezier(0.4, 0, 0.2, 1);
-  }
-
-  /* Prevent body scroll when menu is open */
-  body:has(.navbar-sidebar) {
-    overflow: hidden;
+    width: 100% !important;
+    max-width: 300px !important;
   }
 }
 
@@ -1188,11 +1680,8 @@ pre[class*="language-"] {
   }
 
   .navbar__logo {
-    height: 24px;
-  }
-
-  .navbar-sidebar {
-    max-width: 280px;
+    height: 26px;
+    width: 26px;
   }
 
   .footer__title {

@@ -1,7 +1,7 @@
 import React from 'react';
 import clsx from 'clsx';
 import {HtmlClassNameProvider, ThemeClassNames} from '@docusaurus/theme-common';
-import {BlogPostProvider} from '@docusaurus/theme-common/internal';
+import {BlogPostProvider, useBlogPost} from '@docusaurus/plugin-content-blog/client';
 import BlogLayout from '@theme/BlogLayout';
 import BlogPostItem from '@theme/BlogPostItem';
 import BlogPostPaginator from '@theme/BlogPostPaginator';
@@ -10,8 +10,8 @@ import TOC from '@theme/TOC';
 import type {Props} from '@theme/BlogPostPage';
 import styles from './styles.module.css';
 
-function BlogPostPageContent({sidebar, children}: Props): JSX.Element {
-  const {metadata, toc} = children.type;
+function BlogPostPageContent({sidebar, children}: {sidebar: any; children: React.ReactNode}): React.JSX.Element {
+  const {metadata, toc} = useBlogPost();
   const {nextItem, prevItem, frontMatter} = metadata;
   const {
     hide_table_of_contents: hideTableOfContents,
@@ -52,7 +52,7 @@ function BlogPostPageContent({sidebar, children}: Props): JSX.Element {
   );
 }
 
-export default function BlogPostPage(props: Props): JSX.Element {
+export default function BlogPostPage(props: Props): React.JSX.Element {
   const BlogPostContent = props.content;
   return (
     <BlogPostProvider content={props.content} isBlogPostPage>

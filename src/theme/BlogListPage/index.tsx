@@ -13,7 +13,7 @@ import type {Props} from '@theme/BlogListPage';
 import BlogPostItems from '@theme/BlogPostItems';
 import styles from './styles.module.css';
 
-function BlogListPageMetadata(props: Props): JSX.Element {
+function BlogListPageMetadata(props: Props): React.JSX.Element {
   const {metadata} = props;
   return (
     <>
@@ -23,7 +23,7 @@ function BlogListPageMetadata(props: Props): JSX.Element {
   );
 }
 
-function BlogListPageContent(props: Props): JSX.Element {
+function BlogListPageContent(props: Props): React.JSX.Element {
   const {metadata, items} = props;
   return (
     <BlogLayout>
@@ -50,7 +50,7 @@ function BlogListPageContent(props: Props): JSX.Element {
   );
 }
 
-export default function BlogListPage(props: Props): JSX.Element {
+export default function BlogListPage(props: Props): React.JSX.Element {
   return (
     <HtmlClassNameProvider
       className={clsx(

@@ -86,6 +86,10 @@
               "sidebar": "mainSidebar"
             },
             {
+              "id": "RAG_CHATBOT_INTEGRATION",
+              "path": "/docs/RAG_CHATBOT_INTEGRATION"
+            },
+            {
               "id": "robotic-nervous-system/index",
               "path": "/docs/robotic-nervous-system/",
               "sidebar": "mainSidebar"
